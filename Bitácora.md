@@ -21,8 +21,11 @@ Para llevar a cabo la detección primero divide la imagen en una cuadrícula de 
 ***
 
 _![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/99ced693-9694-40bd-8ce6-367c4e8a7d0c)_
+
 _Figura 1_
 _![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/48c52063-1b8f-4b27-9302-811097ee0f6a)_
+
 _Figura 2_
 _![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/601bba2c-a174-49d0-b82c-26fa222d8923)_
+
 _Figura 3_
