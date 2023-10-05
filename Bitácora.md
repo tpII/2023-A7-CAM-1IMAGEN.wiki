@@ -1,16 +1,13 @@
-# 24/08
-## Elección del proyecto
-### explicar un poco
+# 24/08 Elección del proyecto
+Ya con el grupo armado se eligio el proyecto A7.
 
-# 31/08
-## Inicio de plan de proyecto
-### explicar un poco
+# 31/08 Inicio de plan de proyecto
+Se realizo una primer reunion para organizar las semanas proximas.
 
-# 03/09
-## Investigación para plan de proyecto
-### explicar un poco
+# 03/09 Investigación para plan de proyecto
+Durante el dia investigamos  que librerias se podrian utilizar, se definio utilizar principalmente opencv y aruco.
 
-# 09/15 Pruebas la detección de objetos
+# 09/09 Pruebas la detección de objetos
 Durante la investigación y confección de plan de proyecto, luego de analizar alternativas, decidimos que lo primero a realizar es lograr detectar un objeto con una cámara para luego poder calcular la distancia al mismo. Para esto utilizaremos openCV y numpy. Se tratan de dos librerías de python3, de las cuales utilizaremos un modelo pre entrenado que utiliza el algoritmo YOLO (Your only look ones), se trata de un algoritmo que se utiliza mucho en vehículos autónomos, lo cual implica procesar las imágenes en tiempo real. 
 
 YOLO utiliza deep learning y CNN para detectar objetos con "ver" la imagen una sola vez, lo que le permite ser el más rápido de todos (aunque sacrifica un poco de exactitud). Esta rapidez le permite fácilmente detectar objetos en tiempo real en videos (hasta 30 FPS).
@@ -23,3 +20,5 @@ _Figura 1_
 _Figura 2_
 ### _![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/601bba2c-a174-49d0-b82c-26fa222d8923)_
  _Figura 3_
+
+#26/09
