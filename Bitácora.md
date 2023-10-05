@@ -22,9 +22,11 @@ _Figura 2_
  _Figura 3_
 
 # 26/09 Investigacion sobre entrenamiento de redes neuronales y arucos.
-Se implementaron los codigos de calibracion.py y realidad_3d.py para probar la camara y librerias.
+Se implementaron los códigos de calibracion.py y Realidad_3D.py para probar la cámara y librerías.
 
-# 28/09 Prueba de algoritmos de calibracion de camara
-Las pruebas de los algoritmos de calibracion fallaron, por lo que no pudimos continuar.
+# 28/09 Prueba de algoritmos de calibración de cámara
+La calibración se realiza con un grafico impreso tipo tablero de ajedrez. El algoritmo calibracion.py detecta las esquinas internas de los recuadros blancos y negros y devuelve valores de distorsión que luego son utilizados en el algoritmo Realidad_3D.py: junto con la deteccion de un ArUco en la camara dibuja ejes coordenados x, y, z sobre los cuales se puede a su vez dibujar la figura que se desee en tiempo real. 
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/45057146/7d9da26b-1453-4283-a3d2-c25437889035)
+
 
 # 05/10 Informe de avance
