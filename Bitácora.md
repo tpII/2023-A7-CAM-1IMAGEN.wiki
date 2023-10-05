@@ -26,7 +26,8 @@ Se implementaron los códigos de calibracion.py y Realidad_3D.py para probar la 
 
 # 28/09 Prueba de algoritmos de calibración de cámara
 La calibración se realiza con un grafico impreso tipo tablero de ajedrez. El algoritmo calibracion.py detecta las esquinas internas de los recuadros blancos y negros y devuelve valores de distorsión que luego son utilizados en el algoritmo Realidad_3D.py: junto con la deteccion de un ArUco en la camara dibuja ejes coordenados x, y, z sobre los cuales se puede a su vez dibujar la figura que se desee en tiempo real. 
-![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/45057146/7d9da26b-1453-4283-a3d2-c25437889035)
+### _![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/45057146/7d9da26b-1453-4283-a3d2-c25437889035)_
+_Figura 4_
 
 
 # 05/10 Informe de avance
