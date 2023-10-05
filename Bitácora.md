@@ -21,4 +21,8 @@ _Figura 2_
 ### _![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/601bba2c-a174-49d0-b82c-26fa222d8923)_
  _Figura 3_
 
-#26/09
+#26/09 Investigacion sobre entrenamiento de redes neuronales y arucos.
+Se implementaron los codigos de calibracion.py y realidad_3d.py para probar la camara y librerias.
+
+#28/09 Prueba de algoritmos de calibracion de camara
+Las pruebas de los algoritmos de calibracion fallaron, por lo que no pudimos continuar.
