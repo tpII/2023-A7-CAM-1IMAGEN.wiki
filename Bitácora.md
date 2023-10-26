@@ -31,3 +31,6 @@ _Figura 4_
 
 
 # 05/10 Informe de avance
+
+# 26/10 Pagina web para visualizar la cámara y datos.
+Se eligió ruby in rails para diseñar la base datos junto con el front de la pagina ya que tenemos conocimientos por otra materia anterior.
