@@ -35,3 +35,5 @@ _Figura 4_
 # 26/10 Pagina web para visualizar la cámara y datos.
 Se eligió ruby in rails para diseñar la base datos junto con el front de la pagina ya que tenemos conocimientos por otra materia anterior.
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/113049795/86d421e9-296d-43f7-85cf-09ad4cc00752)
+
+# 30/10 Detección de arucos.
