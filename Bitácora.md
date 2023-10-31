@@ -37,3 +37,5 @@ Se eligió ruby in rails para diseñar la base datos junto con el front de la pa
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/113049795/86d421e9-296d-43f7-85cf-09ad4cc00752)
 
 # 30/10 Detección de arucos.
+# 31/10 Mejora en la página web 
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/113049795/72580812-2162-4e67-af7d-b453dae29284)
