@@ -40,5 +40,9 @@ Se eligió ruby on rails para diseñar la base datos junto con el front de la pa
 # 31/10 Mejora en la página web 
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/113049795/72580812-2162-4e67-af7d-b453dae29284)
 # 2/11 Integracion de codigos (aruco y yolo)
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/7de879ce-072f-4162-a63d-286ec7924a41)
 # 8/11 Revision de informe de avance 2
 # 8/11 Streaming de video con RSTP como protocolo.
+# 10/11 Estimacion de distancia entre centro de aruco y centro de objeto
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/73176649-794d-4e9f-9f3e-4199859afdf0)
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/bd6bed3e-c3cf-4156-b1d8-40faf0e7d3cc)
