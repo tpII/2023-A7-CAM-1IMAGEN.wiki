@@ -38,9 +38,9 @@ Se eligió ruby on rails para diseñar la base datos junto con el front de la pa
 
 # 30/10 Detección de arucos.
 # 31/10 Mejora en la página web 
-![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/113049795/72580812-2162-4e67-af7d-b453dae29284)
+###![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/113049795/72580812-2162-4e67-af7d-b453dae29284)
 # 2/11 Integracion de codigos (aruco y yolo)
-![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/7de879ce-072f-4162-a63d-286ec7924a41)
+###![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/7de879ce-072f-4162-a63d-286ec7924a41)
 # 8/11 Revision de informe de avance 2
 # 8/11 Streaming de video con RSTP como protocolo.
 # 10/11 Estimacion de distancia entre centro de aruco y centro de objeto
@@ -48,6 +48,6 @@ Se eligió ruby on rails para diseñar la base datos junto con el front de la pa
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/bd6bed3e-c3cf-4156-b1d8-40faf0e7d3cc)
 # 11/11 Estimacion de distancia entre centro de aruco y centro de objeto
 En esta ocacion se logro obtener una aproximacion a la distancia entre centro y centro muy buena, en las siguientes imagenes se puede observar que la distancia calculada es de 45,6cm y la distancia real es muy proxima (46cm aprox)
-![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/28f1b0b9-585c-4a18-9461-71a7d57bfd77)
-![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/92b50913-8e67-4203-b68e-0ec5920f1616)
+###![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/28f1b0b9-585c-4a18-9461-71a7d57bfd77)
+###![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/92b50913-8e67-4203-b68e-0ec5920f1616)
 Igualmente la idea es solo tomar la distancia en el eje X ya que es la que nos sirve para evitar colisiones.
