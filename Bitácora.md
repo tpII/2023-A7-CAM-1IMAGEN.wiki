@@ -46,3 +46,8 @@ Se eligió ruby on rails para diseñar la base datos junto con el front de la pa
 # 10/11 Estimacion de distancia entre centro de aruco y centro de objeto
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/73176649-794d-4e9f-9f3e-4199859afdf0)
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/bd6bed3e-c3cf-4156-b1d8-40faf0e7d3cc)
+# 11/11 Estimacion de distancia entre centro de aruco y centro de objeto
+En esta ocacion se logro obtener una aproximacion a la distancia entre centro y centro muy buena, en las siguientes imagenes se puede observar que la distancia calculada es de 45,6cm y la distancia real es muy proxima (46cm aprox)
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/28f1b0b9-585c-4a18-9461-71a7d57bfd77)
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/92b50913-8e67-4203-b68e-0ec5920f1616)
+Igualmente la idea es solo tomar la distancia en el eje X ya que es la que nos sirve para evitar colisiones.
