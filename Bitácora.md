@@ -60,13 +60,18 @@ Documentación: https://docs.ultralytics.com/
 Buscamos esquinas de los arucos (coordenadas XY en tuplas de las esquinas del aruco). Las esquinas se ordenan en el arreglo desde la primera hasta la ultima en sentido horario, el aruco debe estar posicionado de forma correcta para que funcionen los calculos, es decir, la esquina 1 debe esta arriba a la derecha (se marca con un cuadradito rojo esa esquina)
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/b23484c7-195f-495b-9129-c5f668dc1c39)
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/95dea886-6643-4413-b47d-ecd21137c1e7)
+
 Calculamos el largo del aruco en pixeles para la escala cm/pixeles
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/de0a8503-fb50-4133-b098-4e927ccb703f)
+
 Error en la obtencion del centro del objeto dentro de la funcion del aruco. Era un error al pasar mal un parametro.
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/5fd9b892-9d74-408f-8cc2-98607cdbc0f4)
+
 Calculo de la distancia desde arriba de forma muy precisa
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/577c71e8-53e2-4de6-81db-4dca5264bce5)
+
 Aca se ve que la regla es de 15cm como lo marca en la imagen del calculo de distancia
+
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/2fed5a2d-3cd5-42d5-9d98-51df4d16e057)
 
 
