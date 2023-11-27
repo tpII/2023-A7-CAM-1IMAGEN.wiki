@@ -66,6 +66,8 @@ Calculamos el largo del aruco en pixeles para la escala cm/pixeles
 
 Error en la obtencion del centro del objeto dentro de la funcion del aruco. Era un error al pasar mal un parametro.
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/5fd9b892-9d74-408f-8cc2-98607cdbc0f4)
+![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/79bcc645-5949-49b6-b0ff-e75f6f424a0d)
+
 
 Calculo de la distancia desde arriba de forma muy precisa
 ![image](https://github.com/tpII/2023-A7-CAM-1IMAGEN/assets/89621309/577c71e8-53e2-4de6-81db-4dca5264bce5)
